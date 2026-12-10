@@ -1,6 +1,7 @@
 # SQL Maintenance Data Warehouse
 
-A SQL Server warehouse for maintenance tickets, built with the medallion pattern (bronze, silver, gold), refreshed monthly by one stored procedure, and visualized in a Power BI dashboard that connects live to the local SQL Server.![Uploading image.png…]()
+A SQL Server warehouse for maintenance tickets, built with the medallion pattern (bronze, silver, gold), refreshed monthly by one stored procedure, and visualized in a Power BI dashboard that connects live to the local SQL Server.<img width="1311" height="759" alt="Screenshot 2026-12-10 220839" src="https://github.com/user-attachments/assets/a6780136-bb24-4447-81a1-6dbffc7ee9c6" />
+
 
 
 ## Architecture
